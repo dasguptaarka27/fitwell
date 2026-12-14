@@ -1,0 +1,223 @@
+/*
+ * Fitwell design tokens — generated from the Figma "Primitives" and "Color" collections.
+ * Primitives are never used directly by components; components use the semantic
+ * roles below through the Tailwind theme (tailwind.config.js).
+ *
+ * Default mode: Mauve (v2). Sage (v1) is available with <html data-theme="sage">.
+ */
+:root {
+  /* ── Primitives · rose (warm neutral) ─────────────────────────── */
+  --fw-rose-0: #ffffff;
+  --fw-rose-25: #fffcfb;
+  --fw-rose-50: #fbf7f6;
+  --fw-rose-100: #f5efef;
+  --fw-rose-200: #eae1e2;
+  --fw-rose-300: #d6c9cb;
+  --fw-rose-400: #b0a1a5;
+  --fw-rose-500: #86777b;
+  --fw-rose-600: #66585d;
+  --fw-rose-700: #4b4045;
+  --fw-rose-800: #33292e;
+  --fw-rose-900: #20191c;
+
+  /* ── Primitives · mauve (trust) ───────────────────────────────── */
+  --fw-mauve-50: #f9f3f8;
+  --fw-mauve-100: #f1e5ef;
+  --fw-mauve-200: #e3cbdf;
+  --fw-mauve-300: #cda9c7;
+  --fw-mauve-400: #b286ab;
+  --fw-mauve-500: #95698f;
+  --fw-mauve-600: #7c5377;
+  --fw-mauve-700: #63415f;
+  --fw-mauve-800: #4d3249;
+  --fw-mauve-900: #382435;
+
+  /* ── Primitives · orange (attention) ──────────────────────────── */
+  --fw-orange-50: #fff5ee;
+  --fw-orange-100: #ffe8d7;
+  --fw-orange-200: #ffcfae;
+  --fw-orange-300: #fdb07f;
+  --fw-orange-400: #f8925a;
+  --fw-orange-500: #ea7638;
+  --fw-orange-600: #c65c22;
+  --fw-orange-700: #9c4519;
+
+  /* ── Primitives · pastels & status ────────────────────────────── */
+  --fw-cream-100: #fbf0dc;
+  --fw-cream-700: #7a5a18;
+  --fw-lav-100: #eee9f8;
+  --fw-lav-700: #594c8a;
+  --fw-red-50: #fcedea;
+  --fw-red-600: #b23a2a;
+
+  /* ── Primitives · Sage (v1) families ──────────────────────────── */
+  --fw-neutral-0: #ffffff;
+  --fw-neutral-25: #fcfaf6;
+  --fw-neutral-50: #f6f2ea;
+  --fw-neutral-100: #eee8dd;
+  --fw-neutral-200: #e1d9cb;
+  --fw-neutral-300: #c9bfae;
+  --fw-neutral-400: #a39988;
+  --fw-neutral-500: #7b7264;
+  --fw-neutral-600: #5d564a;
+  --fw-neutral-900: #1b1915;
+  --fw-sage-50: #f0f4ec;
+  --fw-sage-100: #e0e9d8;
+  --fw-sage-200: #c4d5b7;
+  --fw-sage-300: #a1bb90;
+  --fw-sage-400: #7d9d6b;
+  --fw-sage-500: #5f7f50;
+  --fw-sage-600: #4a663e;
+  --fw-sage-700: #3a5131;
+  --fw-sage-800: #2b3d26;
+  --fw-sage-900: #1e2b1b;
+  --fw-clay-50: #fcf1ea;
+  --fw-clay-100: #f7dfcf;
+  --fw-clay-200: #efc0a3;
+  --fw-clay-300: #e39c74;
+  --fw-clay-400: #d47c50;
+  --fw-clay-600: #9f4e2b;
+  --fw-butter-100: #f8edc6;
+  --fw-butter-700: #7a5d0e;
+  --fw-lilac-100: #e9e4f6;
+  --fw-lilac-700: #54478f;
+
+  /* ── Primitives · alpha ───────────────────────────────────────── */
+  --fw-alpha-white-16: rgb(255 255 255 / 0.16);
+  --fw-alpha-white-64: rgb(255 255 255 / 0.64);
+  --fw-alpha-black-48: rgb(0 0 0 / 0.48);
+  --fw-alpha-black-6: rgb(0 0 0 / 0.06);
+  --fw-alpha-black-12: rgb(0 0 0 / 0.12);
+  --fw-alpha-mauve-8: rgb(77 48 71 / 0.08);
+  --fw-alpha-mauve-16: rgb(77 48 71 / 0.16);
+
+  /* ── Semantic · Mauve mode (default) ──────────────────────────── */
+  --fw-color-bg-canvas: var(--fw-rose-50);
+  --fw-color-bg-subtle: var(--fw-rose-100);
+  --fw-color-bg-brand: var(--fw-mauve-700);
+  --fw-color-bg-brand-hover: var(--fw-mauve-600);
+  --fw-color-bg-brand-subtle: var(--fw-mauve-100);
+  --fw-color-bg-brand-muted: var(--fw-mauve-50);
+  --fw-color-bg-accent: var(--fw-orange-400);
+  --fw-color-bg-accent-subtle: var(--fw-orange-50);
+  --fw-color-bg-accent-muted: var(--fw-orange-100);
+  --fw-color-bg-accent-pressed: var(--fw-orange-200);
+  --fw-color-bg-butter: var(--fw-cream-100);
+  --fw-color-bg-lilac: var(--fw-lav-100);
+  --fw-color-bg-danger-subtle: var(--fw-red-50);
+  --fw-color-bg-overlay: var(--fw-alpha-black-48);
+
+  --fw-color-surface-default: var(--fw-rose-0);
+  --fw-color-surface-raised: var(--fw-rose-25);
+  --fw-color-surface-inverse: var(--fw-mauve-800);
+  --fw-color-surface-glass: var(--fw-alpha-white-64);
+  --fw-color-surface-on-dark: var(--fw-alpha-white-16);
+
+  --fw-color-text-primary: var(--fw-rose-900);
+  --fw-color-text-secondary: var(--fw-rose-600);
+  --fw-color-text-tertiary: var(--fw-rose-500);
+  --fw-color-text-disabled: var(--fw-rose-400);
+  --fw-color-text-on-brand: var(--fw-rose-25);
+  --fw-color-text-on-brand-muted: var(--fw-mauve-200);
+  --fw-color-text-brand: var(--fw-mauve-600);
+  --fw-color-text-accent: var(--fw-orange-700);
+  --fw-color-text-butter: var(--fw-cream-700);
+  --fw-color-text-lilac: var(--fw-lav-700);
+  --fw-color-text-danger: var(--fw-red-600);
+
+  --fw-color-icon-primary: var(--fw-rose-900);
+  --fw-color-icon-secondary: var(--fw-rose-500);
+  --fw-color-icon-brand: var(--fw-mauve-600);
+  --fw-color-icon-accent: var(--fw-orange-500);
+  --fw-color-icon-on-brand: var(--fw-rose-25);
+  --fw-color-icon-step-done-on-dark: var(--fw-mauve-300);
+
+  --fw-color-border-subtle: var(--fw-rose-100);
+  --fw-color-border-default: var(--fw-rose-200);
+  --fw-color-border-strong: var(--fw-rose-300);
+  --fw-color-border-focus: var(--fw-mauve-500);
+  --fw-color-border-brand: var(--fw-mauve-700);
+  --fw-color-border-on-dark: var(--fw-alpha-white-16);
+
+  --fw-color-data-platform: var(--fw-mauve-600);
+  --fw-color-data-referral: var(--fw-orange-300);
+  --fw-color-data-track: var(--fw-rose-100);
+  --fw-color-data-platform-on-dark: var(--fw-mauve-200);
+  --fw-color-data-referral-on-dark: var(--fw-orange-300);
+
+  --fw-color-glow-a: var(--fw-orange-200);
+  --fw-color-glow-b: var(--fw-mauve-200);
+  --fw-color-glow-c: var(--fw-orange-300);
+  --fw-color-glow-d: var(--fw-mauve-600);
+  --fw-color-photo-tint: var(--fw-mauve-200);
+  --fw-color-logo-mark-a: var(--fw-orange-400);
+  --fw-color-logo-mark-b: var(--fw-mauve-400);
+  --fw-color-logo-mark-b-on-dark: var(--fw-mauve-300);
+  --fw-color-panel-soft: var(--fw-mauve-200);
+  --fw-color-panel-deep: var(--fw-mauve-700);
+
+  --fw-color-shadow-ambient: var(--fw-alpha-mauve-8);
+  --fw-color-shadow-key: var(--fw-alpha-mauve-16);
+
+  /* ── Elevation ────────────────────────────────────────────────── */
+  --fw-elevation-1: 0 1px 2px 0 var(--fw-color-shadow-ambient);
+  --fw-elevation-2: 0 1px 3px 0 var(--fw-color-shadow-ambient), 0 8px 24px -6px var(--fw-color-shadow-key);
+  --fw-elevation-3: 0 2px 6px 0 var(--fw-color-shadow-ambient), 0 24px 48px -12px var(--fw-color-shadow-key);
+}
+
+/* ── Semantic · Sage (v1) mode ────────────────────────────────────── */
+[data-theme='sage'] {
+  --fw-color-bg-canvas: var(--fw-neutral-50);
+  --fw-color-bg-subtle: var(--fw-neutral-100);
+  --fw-color-bg-brand: var(--fw-sage-800);
+  --fw-color-bg-brand-hover: var(--fw-sage-700);
+  --fw-color-bg-brand-subtle: var(--fw-sage-100);
+  --fw-color-bg-brand-muted: var(--fw-sage-50);
+  --fw-color-bg-accent: var(--fw-clay-400);
+  --fw-color-bg-accent-subtle: var(--fw-clay-50);
+  --fw-color-bg-accent-muted: var(--fw-clay-100);
+  --fw-color-bg-accent-pressed: var(--fw-clay-200);
+  --fw-color-bg-butter: var(--fw-butter-100);
+  --fw-color-bg-lilac: var(--fw-lilac-100);
+  --fw-color-surface-default: var(--fw-neutral-0);
+  --fw-color-surface-raised: var(--fw-neutral-25);
+  --fw-color-surface-inverse: var(--fw-sage-900);
+  --fw-color-text-primary: var(--fw-neutral-900);
+  --fw-color-text-secondary: var(--fw-neutral-600);
+  --fw-color-text-tertiary: var(--fw-neutral-500);
+  --fw-color-text-disabled: var(--fw-neutral-400);
+  --fw-color-text-on-brand: var(--fw-neutral-25);
+  --fw-color-text-on-brand-muted: var(--fw-sage-200);
+  --fw-color-text-brand: var(--fw-sage-600);
+  --fw-color-text-accent: var(--fw-clay-600);
+  --fw-color-text-butter: var(--fw-butter-700);
+  --fw-color-text-lilac: var(--fw-lilac-700);
+  --fw-color-icon-primary: var(--fw-neutral-900);
+  --fw-color-icon-secondary: var(--fw-neutral-500);
+  --fw-color-icon-brand: var(--fw-sage-600);
+  --fw-color-icon-accent: var(--fw-clay-400);
+  --fw-color-icon-on-brand: var(--fw-neutral-25);
+  --fw-color-icon-step-done-on-dark: var(--fw-sage-400);
+  --fw-color-border-subtle: var(--fw-neutral-100);
+  --fw-color-border-default: var(--fw-neutral-200);
+  --fw-color-border-strong: var(--fw-neutral-300);
+  --fw-color-border-focus: var(--fw-sage-500);
+  --fw-color-border-brand: var(--fw-sage-800);
+  --fw-color-data-platform: var(--fw-sage-600);
+  --fw-color-data-referral: var(--fw-clay-300);
+  --fw-color-data-track: var(--fw-neutral-100);
+  --fw-color-data-platform-on-dark: var(--fw-clay-400);
+  --fw-color-data-referral-on-dark: var(--fw-sage-300);
+  --fw-color-glow-a: var(--fw-clay-200);
+  --fw-color-glow-b: var(--fw-sage-200);
+  --fw-color-glow-c: var(--fw-clay-400);
+  --fw-color-glow-d: var(--fw-sage-700);
+  --fw-color-photo-tint: var(--fw-sage-300);
+  --fw-color-logo-mark-a: var(--fw-clay-400);
+  --fw-color-logo-mark-b: var(--fw-sage-400);
+  --fw-color-logo-mark-b-on-dark: var(--fw-sage-300);
+  --fw-color-panel-soft: var(--fw-sage-200);
+  --fw-color-panel-deep: var(--fw-sage-700);
+  --fw-color-shadow-ambient: var(--fw-alpha-black-6);
+  --fw-color-shadow-key: var(--fw-alpha-black-12);
+}
